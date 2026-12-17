@@ -1,7 +1,7 @@
 {
   "last_message_ids": {
-    "@iamusd": 80684,
-    "@UtoFx": 101108
+    "@iamusd": 80686,
+    "@UtoFx": 101109
   },
   "dead_letter": [
     {
@@ -1736,8 +1736,8 @@
     }
   ],
   "stats": {
-    "total_sent": 24156,
+    "total_sent": 24159,
     "total_failed": 346,
-    "last_run": "2026-12-17T15:05:40.183738"
+    "last_run": "2026-12-17T15:10:50.617868"
   }
 }
