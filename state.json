@@ -1,18 +1,23 @@
 {
   "last_message_ids": {
     "@iamusd": 81162,
-    "@UtoFx": 101382
+    "@UtoFx": 101383
   },
   "dead_letter": [
     {
       "channel": "@iamusd",
       "msg_id": 81119,
       "added_at": "2026-12-31T16:56:34.326926"
+    },
+    {
+      "channel": "@UtoFx",
+      "msg_id": 101383,
+      "added_at": "2027-01-02T02:06:27.971292"
     }
   ],
   "stats": {
     "total_sent": 557,
-    "total_failed": 1,
-    "last_run": "2027-01-02T02:00:54.575079"
+    "total_failed": 2,
+    "last_run": "2027-01-02T02:06:27.972619"
   }
 }
